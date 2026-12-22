@@ -35,6 +35,6 @@ Curious and clumsy
   <img src="https://www.gitskins.com/api/section/social?username=kriti-dev07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F218429678%3Fu%3Db3cae1fb31ad3d024736a5969a64227ad8671eb9%26v%3D4" alt="kriti-dev07 social visual" />
 </p>
 
-<a href="https://github.com/kriti-dev07">GitHub</a>
 
-<p align="center"><sub>KRITI MITTAL · <a href="https://www.gitskins.com/readme-generator?template=community-akshay-kumar-k-887g">Akshay Kumar k</a> template by <a href="https://www.gitskins.com/creators/Akshayk4284">@Akshayk4284</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kriti-dev07">GitSkins</a></sub></p>
+
+
