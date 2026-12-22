@@ -1,40 +1,74 @@
-## Profile
+```md
+<div align="center">
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kriti-dev07"><img src="https://www.gitskins.com/api/section/hero?username=kriti-dev07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F218429678%3Fu%3Db3cae1fb31ad3d024736a5969a64227ad8671eb9%26v%3D4" alt="kriti-dev07 hero visual" /></a>
-</p>
+# Hey, I'm Kriti Mittal! 👋
 
+### Developer | Open Source Enthusiast | Problem Solver
 
-## About
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Learning+and+Building+Every+Day;Exploring+Open+Source;C%2B%2B+%7C+Python;Turning+Ideas+Into+Code" />
 
-Curious and clumsy
+</div>
 
-- 📍 Based in **India**
-- 🏢 Working at **Indian Institute of Information Technology,Bhopal**
-- 👥 **2** followers · **3** following
+---
 
-## Stack
+## 💫 About Me
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+- 🎓 IT undergraduate at IIIT Bhopal
+- 💻 Currently working with C++ and Python
+- 🌱 Exploring Open Source Development
+- 🔭 Building **ChronoCode**
+- 🎯 Interested in DSA, software development and collaborative projects
+- ⚡ Always curious about how things work!
 
-## Signals
+---
 
-<table>
-<tr><td align="center"><b>4</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>177</b><br/><sub>contributions</sub></td></tr>
-</table>
+## 🛠️ Tech Stack
 
-## Projects
+<div align="center">
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=kriti-dev07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F218429678%3Fu%3Db3cae1fb31ad3d024736a5969a64227ad8671eb9%26v%3D4" alt="kriti-dev07 projects visual" />
-</p>
+<img src="https://skillicons.dev/icons?i=cpp,python,git,github,vscode,linux" />
 
-## Contact
+</div>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=kriti-dev07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F218429678%3Fu%3Db3cae1fb31ad3d024736a5969a64227ad8671eb9%26v%3D4" alt="kriti-dev07 social visual" />
-</p>
+---
 
+## 🚀 Featured Project
 
+### ChronoCode
 
+A developer productivity project focused on tracking coding progress across competitive programming platforms.
 
+[Explore my repositories](https://github.com/kriti-dev07?tab=repositories)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kriti-dev07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriti-dev07&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=kriti-dev07&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kriti-dev07)
+
+</div>
+
+<div align="center">
+
+### "Building, breaking, learning, and building again." 💙
+
+</div>
+```
