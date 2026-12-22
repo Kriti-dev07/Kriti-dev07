@@ -4,11 +4,10 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kriti-dev07"><img src="https://www.gitskins.com/api/section/hero?username=kriti-dev07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F218429678%3Fu%3Db3cae1fb31ad3d024736a5969a64227ad8671eb9%26v%3D4" alt="kriti-dev07 hero visual" /></a>
 </p>
 
-**KRITI MITTAL** · Backend or systems engineer
 
 ## About
 
-Curious mind learning to code 
+Curious and clumsy
 
 - 📍 Based in **India**
 - 🏢 Working at **Indian Institute of Information Technology,Bhopal**
